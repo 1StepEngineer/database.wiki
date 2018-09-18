@@ -32,7 +32,8 @@ db.users.find({"username":"caojing"})
 db.users.update({"username":"maozedong"},{$set:{"group":"china"}})
 //save(),只能传id的值，save必须把所有值都指定
 db.users.save({"_id" : ObjectId("5ba0b7826bccddc0e4ad5f0a"), "username" : "caojingjing"})
-
+//remove()删除
+db.users.remove({"username":"maozedong"})
 ```
 # robomongo 
 参考：https://robomongo.org/download  
