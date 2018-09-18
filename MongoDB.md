@@ -18,6 +18,8 @@ use test
 db.users.insert({"username":"caojing"});
 //显示集合
 show collections;
+//查找集合下所有信息
+db.users.find()
 ```
 # robomongo 
 参考：https://robomongo.org/download  
