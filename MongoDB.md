@@ -9,7 +9,16 @@ MongoDB是非关系型数据库。no sql数据库，也称为文档数据库。�
 * 副本集
 * 分片
 # 基本使用
-
+``` javascript
+//显示数据库
+show dbs
+//创建一个数据库，可以直接使用，但前提必须插入一条数据，才能真实产生数据库
+use test
+//插入集合
+db.users.insert({"username":"caojing"});
+//显示集合
+show collections;
+```
 # robomongo 
 参考：https://robomongo.org/download  
 mongodb的可视化界面
