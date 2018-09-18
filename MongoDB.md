@@ -20,6 +20,8 @@ db.users.insert({"username":"caojing"});
 show collections;
 //查找集合下所有信息
 db.users.find()  //{ "_id" : ObjectId("5ba0b7826bccddc0e4ad5f0a"), "username" : "caojing" },"_id"为文档id
+//获取集合数量
+db.users.find().count() //1
 ```
 # robomongo 
 参考：https://robomongo.org/download  
