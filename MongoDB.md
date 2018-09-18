@@ -8,7 +8,8 @@ MongoDB是非关系型数据库。no sql数据库，也称为文档数据库。�
 * 支持索引
 * 副本集
 * 分片
+# 基本使用
+
 # robomongo 
 参考：https://robomongo.org/download  
 mongodb的可视化界面
-# 基本使用
