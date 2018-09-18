@@ -24,6 +24,10 @@ db.users.find()  //{ "_id" : ObjectId("5ba0b7826bccddc0e4ad5f0a"), "username" : 
 db.users.find().count() //1
 //获取一条数据的详细信息
 db.users.find({"username":"caojing"})
+
+/*
+*更新
+*/
 ```
 # robomongo 
 参考：https://robomongo.org/download  
