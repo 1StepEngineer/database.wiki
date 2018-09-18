@@ -30,6 +30,9 @@ db.users.find({"username":"caojing"})
 */
 //更新，第1个参数条件，第2个更新的内容，第3个更新的配置
 db.users.update({"username":"maozedong"},{$set:{"group":"china"}})
+//save(),只能传id的值
+db.users.save({"_id" : ObjectId("5ba0b7826bccddc0e4ad5f0a"), "username" : "caojingjing"})
+
 ```
 # robomongo 
 参考：https://robomongo.org/download  
