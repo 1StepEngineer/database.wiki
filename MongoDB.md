@@ -19,7 +19,7 @@ db.users.insert({"username":"caojing"});
 //显示集合
 show collections;
 //查找集合下所有信息
-db.users.find()
+db.users.find()  //{ "_id" : ObjectId("5ba0b7826bccddc0e4ad5f0a"), "username" : "caojing" },"_id"为文档id
 ```
 # robomongo 
 参考：https://robomongo.org/download  
