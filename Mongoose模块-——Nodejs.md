@@ -25,7 +25,8 @@ var blogSchema = new Schema({
 });
 ```
 ## Model
-nodejs中对象与mongodb中文档对应的功能
+nodejs中对象与mongodb中文档对应的功能  
+从我们的Schema定义模型的构造函数编译。实例这些模型代表文档可以从我们的数据库中保存和检索。从数据库中依靠这些模型来操作所有文档创建和检索。操作数据库。
 ## 示例
 ``` javascript
 //model.js
