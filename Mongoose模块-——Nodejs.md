@@ -8,3 +8,81 @@ uri = 'mongodb://localhost/test'; //简化版，省略用户名和密码就是�
 nodejs中对象与mongodb中文档对应的功能
 ## Schema
 数据结构和类型的定义
+## 示例
+``` javascript
+//model.js
+let mongoose= require('mongoose')
+let uri = 'mongodb://username:password@hostname:port/databasename';//定位符
+uri = 'mongodb://localhost/test'
+mongoose.connect(uri, { useNewUrlParser: true })
+let BookSchema = new mongoose.Schema({
+	name:String,
+	author:String,
+	publishTime:Date
+})
+mongoose.model('Book',BookSchema)  //model命名的时候第1个字大写
+//insert.js
+let mongoose = require('mongoose');
+require('./model.js')
+let Book = mongoose.model('Book');
+let book = new Book({
+	name:'caojing',
+	author:'c',
+	publishTime:new Date()
+})
+book.save(function(err){
+	console.log('save status:',err ? 'failed' : 'success')
+})
+//find.js
+let mongoose = require('mongoose')
+require('./model.js')
+let Book = mongoose.model('Book')
+Book.find({},(err,docs)=>{
+	if(err){
+		console.log('err:',err)
+		return
+	}
+	console.log('result:',docs)
+})
+//findOne.js
+let mongoose = require('mongoose')
+require('./model.js')
+let Book = mongoose.model('Book')
+Book.findOne({name:'caojing'},(err,doc)=>{
+	if(err){
+		console.log('err:',err)
+		return
+	}
+	console.log('result',doc)
+})
+//remove.js
+let mongoose = require('mongoose')
+require('./model.js')
+let Book = mongoose.model('Book')
+Book.findOne({author:'maozedong'},(err,doc)=>{
+	if(err){
+		console.log('findOne err:',err)
+		return
+	}
+	if(doc){
+		doc.remove()
+	}
+})
+//condition.js
+let mongoose = require('mongoose')
+require('./model.js')
+let Book = mongoose.model('Book')
+let cond = {
+	$or:[            //$or 或者 $on
+	{author:'caojing'},
+	{author:'jiangpeng'}
+	]
+}
+Book.find(cond,(err,doc)=>{
+	if(err){
+		console.log('find by cond err:',err)
+		return
+	}
+	console.log('cond:',cond,'results:',doc)
+})
+```
