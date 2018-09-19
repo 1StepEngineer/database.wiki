@@ -8,7 +8,24 @@ uri = 'mongodb://localhost/test'; //简化版，省略用户名和密码就是�
 ## Model
 nodejs中对象与mongodb中文档对应的功能
 ## Schema
-数据结构和类型的定义
+Mongoose的一切都始于一个Schema。每个schema映射到MongoDB的集合(collection)和定义该集合(collection)中的文档的形式。  
+``` javascript
+var mongoose = require('mongoose');
+var Schema = mongoose.Schema;
+
+var blogSchema = new Schema({
+  title:  String,
+  author: String,
+  body:   String,
+  comments: [{ body: String, date: Date }],
+  date: { type: Date, default: Date.now },
+  hidden: Boolean,
+  meta: {
+    votes: Number,
+    favs:  Number
+  }
+});
+```
 ## 示例
 ``` javascript
 //model.js
