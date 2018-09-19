@@ -5,8 +5,6 @@ let uri = 'mongodb://username:password@hostname:port/databasename';//完整版
 uri = 'mongodb://localhost/test'; //简化版，省略用户名和密码就是不用验证，省略端口号默认27017
 ```
 # 使用Mongoose模块操作MongoDB
-## Model
-nodejs中对象与mongodb中文档对应的功能
 ## Schema
 Mongoose的一切都始于一个Schema。每个schema映射到MongoDB的集合(collection)和定义该集合(collection)中的文档的形式。  
 ``` javascript
@@ -26,6 +24,8 @@ var blogSchema = new Schema({
   }
 });
 ```
+## Model
+nodejs中对象与mongodb中文档对应的功能
 ## 示例
 ``` javascript
 //model.js
