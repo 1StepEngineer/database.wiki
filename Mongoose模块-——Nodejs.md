@@ -1,3 +1,4 @@
+参考文档：https://mongoose.shujuwajue.com/guide/models.html
 # 定位符
 ``` javascript
 let uri = 'mongodb://username:password@hostname:port/databasename';//完整版
