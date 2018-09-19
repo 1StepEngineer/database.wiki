@@ -6,7 +6,7 @@ uri = 'mongodb://localhost/test'; //简化版，省略用户名和密码就是�
 ```
 # 使用Mongoose模块操作MongoDB
 ## Schema
-Mongoose的一切都始于一个Schema。每个schema映射到MongoDB的集合(collection)和定义该集合(collection)中的文档的形式。  
+Mongoose的一切都始于一个Schema。每个schema映射到MongoDB的集合(collection)和定义该集合(collection)中的文档的形式。一个schema相当于数据库里面的一个表  
 ``` javascript
 var mongoose = require('mongoose');
 var Schema = mongoose.Schema;
