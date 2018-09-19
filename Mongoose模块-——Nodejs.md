@@ -21,6 +21,8 @@ let BookSchema = new mongoose.Schema({
 	publishTime:Date
 })
 mongoose.model('Book',BookSchema)  //model命名的时候第1个字大写
+```
+``` javascript
 //insert.js
 let mongoose = require('mongoose');
 require('./model.js')
@@ -33,6 +35,8 @@ let book = new Book({
 book.save(function(err){
 	console.log('save status:',err ? 'failed' : 'success')
 })
+```
+``` javascript
 //find.js
 let mongoose = require('mongoose')
 require('./model.js')
@@ -44,6 +48,8 @@ Book.find({},(err,docs)=>{
 	}
 	console.log('result:',docs)
 })
+```
+``` javascript
 //findOne.js
 let mongoose = require('mongoose')
 require('./model.js')
@@ -55,6 +61,8 @@ Book.findOne({name:'caojing'},(err,doc)=>{
 	}
 	console.log('result',doc)
 })
+```
+``` javascript
 //remove.js
 let mongoose = require('mongoose')
 require('./model.js')
@@ -68,6 +76,8 @@ Book.findOne({author:'maozedong'},(err,doc)=>{
 		doc.remove()
 	}
 })
+```
+``` javascript
 //condition.js
 let mongoose = require('mongoose')
 require('./model.js')
